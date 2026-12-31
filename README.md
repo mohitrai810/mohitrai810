@@ -1,58 +1,82 @@
-# Hi, I'm Mohit
+# MOHIT KUMAR
 
-<p align="left">
-  <a href="https://linkedin.com"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://leetcode.com"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
-  <a href="mailto:mohitrai22222@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&duration=2500&pause=700&color=FFFFFF&background=000000&center=true&vCenter=true&width=760&lines=SOFTWARE+ENGINEER+%7C+5G+SYSTEMS;APPLIED+AI+%7C+RAG+%7C+SLMS;PYTHON+%2B+C+%2B+LINUX;BUILD+IT.+MEASURE+IT.+SHIP+IT." alt="Typing SVG" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Systems+%26+GenAI+Engineer;Building+whatever+I+like;C+%7C+Python+%7C+Linux+Systems;LeetCode+Knight+(Peak+1920)" alt="Typing SVG" />
+  <a href="mailto:mohitrai22222@gmail.com"><img src="https://img.shields.io/badge/EMAIL-000000?style=for-the-badge&logo=gmail&logoColor=ffffff" /></a>
+  <a href="https://www.linkedin.com/in/mohit-rai-369595224/"><img src="https://img.shields.io/badge/LINKEDIN-000000?style=for-the-badge&logo=linkedin&logoColor=ffffff" /></a>
+  <a href="https://leetcode.com/u/mohitrai810/"><img src="https://img.shields.io/badge/LEETCODE-000000?style=for-the-badge&logo=leetcode&logoColor=ffffff" /></a>
+  <a href="https://github.com/mohitrai810"><img src="https://img.shields.io/badge/GITHUB-000000?style=for-the-badge&logo=github&logoColor=ffffff" /></a>
 </p>
 
----
+```text
+Low-level systems. Production AI. Measured engineering.
+I build where C, Linux, Python and language models meet.
+```
 
-### Tech Stack
+## SELECTED BUILD
 
-<p align="left">
-  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
-</p>
+| | SYSTEM | IMPACT |
+|---|---|---|
+| `01` | [**Migrato**](https://github.com/mohitrai810/Migrato) | Specialized **Qwen3-0.6B** migration engine. LoRA validation improved **62.50% -> 85.12%** across 6,598 examples. |
+| `02` | [**Multi-Tenant RAG**](https://github.com/mohitrai810/RAG) | FastAPI + PGVector + Redis. Hybrid retrieval and reranking improved **MRR 0.507 -> 0.700**. |
+| `03` | [**DeepDub**](https://huggingface.co/spaces/mohitrai76/DeepDub) | WhisperX, neural speech synthesis and FFmpeg in one multilingual dubbing pipeline. |
+| `04` | [**Distributed Rate Limiter**](https://github.com/mohitrai810/distributed-rate-limiter) | Redis-backed token bucket middleware built for concurrent API traffic. |
 
----
+## OPEN SOURCE
 
-### Highlights and Stats
+**Merged contributions to [awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps)** - a 150k-star LLM application repository.
 
-* Algorithmic Problem Solving: LeetCode Knight rank with a peak rating of 1920 and 1000+ problems solved across LeetCode, Codeforces, and GeeksforGeeks.
-* Systems Engineering: Developing low-level C modules on Linux, handling memory management, and debugging high-throughput runtime code using GDB.
-* Applied GenAI: Building framework-free retrieval pipelines, custom vector search components, and media processing models.
+- [**Corrective RAG document grading**](https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1627) - added robust parsing for multiline, braced and prefixed JSON responses.
+- [**Qwen local RAG upload integrity**](https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1730) - tracked uploaded PDFs using SHA-256 content hashes.
 
----
+## ENGINEERING STACK
 
-### Featured Repositories
+```text
+APPLIED AI      RAG · Hybrid Retrieval · Cross-Encoder Reranking · LoRA · PEFT
+                 Embeddings · PyTorch · Hugging Face · LLM Evaluation
 
-#### 1. [Production-Oriented RAG and Retrieval Engine](https://github.com/mohitrai810)
-Framework-free modular RAG pipeline featuring 768-dimensional BGE embeddings, PGVector storage, and cross-encoder reranking.Includes an automated evaluation benchmark tracking Hit@K, Precision@K, Recall@K, and MRR.
+BACKEND         Python · FastAPI · PostgreSQL · PGVector · Redis · REST APIs
+                 Async Processing · Streaming · Caching · Prometheus · Docker
 
-#### 2. [DeepDub - AI Video Dubbing Pipeline](https://github.com/mohitrai810)
-Multilingual video dubbing workflow utilizing WhisperX, GPT-3.5, Edge TTS, Demucs, and FFmpeg. Cuts inference latency by 2.5x via chunk-wise speech synthesis and boosts synchronization accuracy by 40%.
-
-#### 3. [Distributed Rate Limiter Middleware](https://github.com/mohitrai810)
-Shared-state Token Bucket rate limiter built on Redis and exposed via FastAPI middleware. Uses atomic Lua scripts inside Redis to eliminate race conditions under concurrent load.
-
----
+SYSTEMS         C · Linux · GDB · Git · Jenkins · Jira · SQL · DSA
+```
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c6ff,100:0072ff&height=120&section=footer" width="100%" />
+  <img src="https://img.shields.io/badge/PYTHON-000000?style=for-the-badge&logo=python&logoColor=ffffff" />
+  <img src="https://img.shields.io/badge/C-000000?style=for-the-badge&logo=c&logoColor=ffffff" />
+  <img src="https://img.shields.io/badge/LINUX-000000?style=for-the-badge&logo=linux&logoColor=ffffff" />
+  <img src="https://img.shields.io/badge/FASTAPI-000000?style=for-the-badge&logo=fastapi&logoColor=ffffff" />
+  <img src="https://img.shields.io/badge/POSTGRESQL-000000?style=for-the-badge&logo=postgresql&logoColor=ffffff" />
+  <img src="https://img.shields.io/badge/REDIS-000000?style=for-the-badge&logo=redis&logoColor=ffffff" />
+  <img src="https://img.shields.io/badge/DOCKER-000000?style=for-the-badge&logo=docker&logoColor=ffffff" />
+  <img src="https://img.shields.io/badge/PYTORCH-000000?style=for-the-badge&logo=pytorch&logoColor=ffffff" />
+</p>
+
+## CURRENTLY
+
+```text
+@ CAPGEMINI  ─  Software Engineer
+              ─  Automating 5G UE Simulator investigation workflows
+              ─  Building RAG over MAC/L2 and RRC/L3 execution logs
+              ─  Debugging C-based UESIM and L3SIM components in Linux
+```
+
+## SIGNAL
+
+```text
+1920  ─  Peak LeetCode rating
+1000+ ─  Problems solved across LeetCode, Codeforces and GFG
+150K  ─  Stars in the open-source ecosystem I contribute to
+```
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=mohitrai810&show_icons=true&theme=transparent&hide_border=true&title_color=ffffff&text_color=ffffff&icon_color=ffffff&bg_color=000000" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohitrai810&layout=compact&theme=transparent&hide_border=true&title_color=ffffff&text_color=ffffff&bg_color=000000" />
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=mohitrai810&color=00c6ff&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=mohitrai810&style=for-the-badge&color=000000&label=PROFILE+VIEWS" alt="Profile views" />
 </p>
