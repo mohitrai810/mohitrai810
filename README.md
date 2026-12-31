@@ -74,7 +74,7 @@ FastAPI middleware using a shared-state token bucket and atomic Lua operations.
 </tr>
 </table>
 
-## OPEN SOURCE
+## OPEN SOURCE merged PR's
 
 [**awesome-llm-apps**](https://github.com/Shubhamsaboo/awesome-llm-apps)
 
