@@ -76,7 +76,7 @@ FastAPI middleware using a shared-state token bucket and atomic Lua operations.
 
 ## OPEN SOURCE
 
-[**awesome-llm-apps**](https://github.com/Shubhamsaboo/awesome-llm-apps) — 150k-star LLM application repository
+[**awesome-llm-apps**](https://github.com/Shubhamsaboo/awesome-llm-apps)
 
 - [**Corrective RAG document grading**](https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1627) — multiline JSON, prefixed text and verdict normalization.
 - [**Qwen local RAG upload integrity**](https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1730) — SHA-256 tracking for uploaded PDFs.
